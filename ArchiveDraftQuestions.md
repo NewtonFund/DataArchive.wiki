@@ -19,10 +19,10 @@ Be careful to include all target audiences
 
 # Demographics
 
-Are you
+Are you  
 (current or past user | prospective user | not expecting to use)
 
-Are you
+Are you  
 (student | early career | senior academic)
 
 
@@ -36,21 +36,23 @@ What per centage of your observing relates to solar system targets?
 
 What per centage of your observing relates to response to transients, triggers or targets of opportunity?
 
-Is your research typically based on discrete data sets from individual telescopes or dependent on combining data from multiple facilities?
+Is your research typically  
+(based on discrete data sets from individual telescopes | dependent on combining data from multiple facilities?)
 
 Does you science typically involve repeated visits to the same source?  
-(Sometimes|  No | Regular Monitoring)
+(Sometimes | No | Regular Monitoring)
 
 
-# Regarding the existing LT Archive
+# Regarding the existing LT Archive specifically
 
-Have you used the LT Science Archive?  
+Have you used the existing LT Science Archive?  
 (Yes, No)
 
 Have you used the LT Science Archive for data product other than your observation data?  
 (Yes, No, Comment:)
 
-Do you find the quicklook images useful?(Yes, No, Comment:)
+Do you find the quicklook images useful?  
+(Yes | No, Comment:)
 
 How would you rate the query speed? (0-5, 0: Bad, 5: Good, Comment:)
 
