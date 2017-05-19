@@ -12,12 +12,11 @@ Be careful to include all target audiences
 * Wider public outreach?
 * Schools?
 
-We discussed an analysis comparing what users **say** they want with what they **actually** do on the existing LT archive. (A SPIE paper?) In order to pursue that, we would need to include in the survey questions that request their input on 
+We discussed an analysis comparing what users **say** they want with what they **actually do** on the existing LT archive. (An SPIE paper?) In order to pursue that, we would need to include in the survey questions that request their input on 
 metrics we can specifically address from the existing logs. That requires a first draft of the 'usage audit' to be prepared before we write the questions.
 
 
 ***
-
 
 ### Demographics
 
@@ -44,6 +43,11 @@ Is your research typically
 Does you science typically involve repeated visits to the same source?  
 (Sometimes | No | Regular Monitoring)
 
+Which best characterises your usage of an observatory archive, thinking only about access to your own proprietary  observations, not data mining
+* Download and keep a copy locally, routinely as soon as available
+* Let data accumlate and download them all once in a block at later date
+* Download the same data multiple times, whenever you want to look at them
+
 
 ### Regarding the existing LT Archive specifically
 
@@ -56,11 +60,11 @@ Have you used the LT Science Archive for data product other than your observatio
 Do you find the quicklook images useful?  
 (Yes | No, Comment:)
 
-How would you rate the query speed? (0-5, 0: Bad, 5: Good, Comment:)
+How would you rate the present query speed?  
+(0-5, 0: Bad, 5: Good, Comment:)
 
-Do you use the Level 2 data products directly for science (other than quick look) or do you reprocess the science data from scratch? (0-5, 0: never, 5: always reprecoes, Comment:)
-
-Would it be useful to merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
+Do you use the archived reduced data products directly for science or do you reprocess the science data from scratch?  
+(0-5, 0: never reprocess, 5: always reprocess, Comment:)
 
 What other features would you like to have?  
 (Comment:)
@@ -68,15 +72,15 @@ What other features would you like to have?
 # LT and other Archive systems
 
 Is it a significant positive appeal to you that a data archive offers science-ready reduced or derived data products rather than raw data?  
-( 1 | 2 | 3 | 4 | 5)
+(0-5)
 
 Would it be useful to provide both science and engineering data?  
-( 1 | 2 | 3 | 4 | 5)
+(0-5)
 
 How useful would it be to integrate with external database  
-( 1 | 2 | 3 | 4 | 5)
+(0-5)
 
-If they were all offered simultaneously what per centage of the time would you expect to use the interface on a science data archive best presented as
+If they were all offered, what per centage of the time would you expect to use an interface presented as
 * A structured web-form-like interface to enter predefined search criteria in a guided manner
 * Command-line style scripting interface for constructing arbitrarily complex queries
 * Fully interactive graphical environment. e.g., browsable google sky with available obs overlaid
@@ -92,7 +96,7 @@ Please rate the user experience of the following archives? (This question could 
 * Variants of CasJobs
 * SuperCOSMOS/VISTA Science Archive
 * InfraRed Science ArchiveESO Archive
-* NASA Exoplanet Archive
+* NASA Exoplanet Archive  
 (0-5 & N/A & Comment: , 0: I used it because that is the only option, 5: would be great if every system is like this)
 
 Name any online data archive (astro, science or anything) that you think merits emulation  
