@@ -1,4 +1,4 @@
-Questions I think we need to ask ourselves
+Questions we must ask ourselves
 * Why are we doing this survey?
 * What can potential users tell us that we can not just figure out for ourselves?
 * This is not a statistically meaningful demographic survey. It is not a vote for the most popular features. Essentially anything any single person asks for becomes a 'requirement', but may be one we end up deciding not to implement.
