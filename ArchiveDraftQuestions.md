@@ -26,6 +26,8 @@ Are you
 Are you  
 (student | early career | senior academic)
 
+Current user?  
+(Not used LT | Used LT but not the archive | Used the archive but not had my own time allocation)
 
 ### Science Areas
 
