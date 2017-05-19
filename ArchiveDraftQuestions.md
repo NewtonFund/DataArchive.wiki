@@ -12,12 +12,14 @@ Be careful to include all target audiences
 * Wider public outreach?
 * Schools?
 
+We discussed an analysis comparing what users **say** they want with what they **actually** do on the existing LT archive. (A SPIE paper?) In order to pursue that, we would need to include in the survey questions that request their input on 
+metrics we can specifically address from the existing logs. That requires a first draft of the 'usage audit' to be prepared before we write the questions.
+
 
 ***
 
 
-
-# Demographics
+### Demographics
 
 Are you  
 (current or past user | prospective user | not expecting to use)
@@ -26,7 +28,7 @@ Are you
 (student | early career | senior academic)
 
 
-# Science Areas
+### Science Areas
 
 Which wavelength range is your **primary** investigation? (one)  
 Which wavelength ranges are also useful to you? (multiple)  
@@ -43,7 +45,7 @@ Does you science typically involve repeated visits to the same source?
 (Sometimes | No | Regular Monitoring)
 
 
-# Regarding the existing LT Archive specifically
+### Regarding the existing LT Archive specifically
 
 Have you used the existing LT Science Archive?  
 (Yes, No)
@@ -65,7 +67,7 @@ What other features would you like to have?
 
 # LT and other Archive systems
 
-Is it significant positive appeal to you that a data archive offers science-ready reduced or derived data products rather than raw data?  
+Is it a significant positive appeal to you that a data archive offers science-ready reduced or derived data products rather than raw data?  
 ( 1 | 2 | 3 | 4 | 5)
 
 Would it be useful to provide both science and engineering data?  
@@ -73,6 +75,12 @@ Would it be useful to provide both science and engineering data?
 
 How useful would it be to integrate with external database  
 ( 1 | 2 | 3 | 4 | 5)
+
+If they were all offered simultaneously what per centage of the time would you expect to use the interface on a science data archive best presented as
+* A structured web-form-like interface to enter predefined search criteria in a guided manner
+* Command-line style scripting interface for constructing arbitrarily complex queries
+* Fully interactive graphical environment. e.g., browsable google sky with available obs overlaid
+* Machine accessible API. Non-human interface
 
 Please rate the user experience of the following archives? (This question could be broken down further into 'ease of use' and 'functional effectiveness' as two different questions?)
 * Liverpool Telescope Archive
@@ -87,6 +95,9 @@ Please rate the user experience of the following archives? (This question could 
 * NASA Exoplanet Archive
 (0-5 & N/A & Comment: , 0: I used it because that is the only option, 5: would be great if every system is like this)
 
+Name any online data archive (astro, science or anything) that you think merits emulation  
+(Comment: )
+
 What are the other Astronomical archives that you have used, and the user experience rating?  
 (Comment: )
 
@@ -95,3 +106,8 @@ What are the other non-Astronomical data archives that you have used, and the us
 
 Would you like to ingest your own data into the archive system?  
 (Yes, No, Comment: )
+
+
+### Other
+
+Though this questionnaire is anonymous, please feel free to contact us with any related thoughts, suggestions or questions or to discuss any aspect of the observatory archive in more detail. 
