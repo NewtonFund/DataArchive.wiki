@@ -49,6 +49,8 @@ For multiple objects?
 
 ### How much time has each time allocation committee used in the past 6 months?
 
+Don't forget that some instruments can generate multiple sets of data in parallel.  e.g. instruments with dichroic can collect multiple sets of data at the same time.  
+
 ### Can I be notified when new data is available?
 
 By email.  
