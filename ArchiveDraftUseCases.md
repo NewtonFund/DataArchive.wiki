@@ -10,7 +10,14 @@ Small data samples, repetitively and promptly running the same query
 
 ### Find matching standard observations to science data
 
+Matched by "being taken as part of same set of observations"?
+Matched by "being taken as close in time"?
+Matched by "being taken in similar conditions"?
+
 ### Can I have a light curve please?
+
+For an individual object?
+For multiple objects?
 
 ### Can I have the associated calibration files used to reduce data?
 
@@ -24,6 +31,17 @@ Small data samples, repetitively and promptly running the same query
 
 ### Can you provide an interactive image preview?
 
+### I've forgotten my password
+
+### What information can I have about proprietary data?
+
+### Can I make my data "truly private" so people can't find out what I have been observing?
+
+### When will this proprietary data become public?  Can you alert me when it does?
+
+### Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 degC
+
+### How much time has each time allocation committee used in the past 6 months?
+
 ### Relate scheduling & archiving
 Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
-
