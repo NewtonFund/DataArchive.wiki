@@ -1,4 +1,4 @@
-### Science Cases
+### Science
 
 * Simple search & download data  
   * i.e. science driven search constraints independent of who made the original observation.
@@ -35,7 +35,7 @@
   * Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
 
 
-### Management/Operation Cases
+### Management/Operational
 
 * I've forgotten my password
 
