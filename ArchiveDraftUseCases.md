@@ -8,6 +8,8 @@ Large data sample covering a time period
 ### Accessing my own observations daily as soon as they available
 Small data samples, repetitively and promptly running the same query
 
+Why daily?  Why not minute by minute?
+
 ### Find matching standard observations to science data
 
 Matched by "being taken as part of same set of observations"?
