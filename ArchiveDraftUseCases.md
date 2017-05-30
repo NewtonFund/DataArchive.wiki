@@ -61,3 +61,9 @@
 * Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 degC
 
 * What information can I have about proprietary data?
+
+* Can I create a single tarball with all the results from different proposals?
+
+* Can I receive an e-mail notification when query finishes?
+  * Users do not need to sit and wait
+  * Users can keep a record of the link
