@@ -1,42 +1,129 @@
 ### Science
 
-* Simple search & download data  
-  * Science driven search constraints independent of who made the original observation.
+1. Simple search & download data (i.e. science driven search constraints independent of who made the original observation)
+  * _Desired Results_
+    * Return all the relevant data in the LT archive as per request
+    * Option to search other archives available online
+  * _Why is it desirable_
+    * LT and non-LT users may not be aware of past observations of the same target in the past and/or with a different telescope/instument.
+  * _Constraints_:
+    * How __truly private__ are our private data?
+    * There are only a limited number of search criteria (derived or raw parameters) we can provide
 
-* Can I submit an automated search by E-mail or other mechanism?
+2. Accessing all my own observations from the past semester
+  * _Desired Results_
+    * Large data sample covering a time period
+  * _Why is it desirable_
+    * The primary science goals of the LT include rapid reaction to transient events and monitor variable objects etc. Observations of this nature contain multi-epoch data of the sources and every snapshot would be useful for their scientific investigations. This "one-click search" can very much enhance the user experience.
+    * For public users, they can follow one's research work easily to, for example, reproduce results.
+  * _Constraints_
+    * Would a heavy user of LT cause disk-space issue when querying all his/her data?
 
-* Accessing all my own observations from the past semester
-  * Large data sample covering a time period
+3. Accessing my own observations daily as soon as they available
+  > Small data samples, repetitively and promptly running the same query
+  > Why daily?  Why not minute by minute?
+  * _Desired Results_
+  * _Why is it desirable_
+  * _Constraints_
 
-* Accessing my own observations daily as soon as they available
-  * Small data samples, repetitively and promptly running the same query
-  * Why daily?  Why not minute by minute?
+4. Can you give me all the photometry for the objects in this field of view?
+  * _Desired Results_
+    * A catalogue with average and stacked magnitude in different magnitude systems (psf, kron, aperature)
+  * _Why is it desirable_
+    * For a single epoch data, it can be compared against other catalogues to understand the instrumental errors without accurate standards (related to 6.)
+    * For multi-epoch data, more precise calibration based on environmental effects (e.g. temperature, rotation angle) can be factored in. It can also be used to generate light curves for the entire field easily (related to 5.)
+  * _Constraints_
+    * Computationally expensive
+    * Disk space for extra catalogues
 
-* Find matching standard observations to science data
-  1. Matched by "being taken as part of same set of observations"?
-  2. Matched by "being taken as close in time"?
-  3. Matched by "being taken in similar conditions"? (seeing/airmass/photometric)
+5. Can I have a light curve please?
+  * _Desired Results_
+    * Returning light curve(s) of the queried source(s) including error bars, with the option of basic straight line, sine function, low order polynomial fits available.
+  * _Why is it desirable_
+    * LT observes a lot of varibility objects, this function can aid users in planning their observations. Especially if the plots can be provided immediately after the observation, and photometry in the entire field of view are provided, false signals due to the instrumental effects can be identified much more quickly and easily.
+  * _Constraints_
+    * Resources for deriving photometry for every object in the field of view
+    * Disk space for extra sets of images
+    * Computationally expensive (related to 4.)
 
-* Can I have a light curve please?
-  1. For an individual object?
-  2. For multiple objects?
+6. Find matching standard observations to science data
+  * _Desired Results_
+    * Returning standard observations. Having the option to select the matching criteria:
+      a. being taken as part of same set of observations
+      b. being taken as close in time
+      c. being taken in similar conditions
+  * _Why is it desirable_
+    * More precise flux calibration requires more/better calibration data
+  * _Constraints_
+    * A lot of environmental conditions have to be logged for (c)
 
-* Can I have the associated calibration files used to reduce data?
+7. Can I have the associated calibration files used to reduce data?
+  * _Desired Results_
+    * Return all the related calibration files that went into the reduction
+  * _Why is it desirable_
+    * Most of the time users reduce their data with more computationally expensive data reduction pipeline to produce higher quality science products
+  * _Constraints_
+    * Disk space
 
-* Can you re-reduce this data for me using specific calibration files that I select?
+8. Can you re-reduce this data for me using these calibration files?
+  * _Desired Results_
+    * Return re-processed data
+  * _Why is it desirable_
+    * Users can quickly check the results by using different combinations of calibration files
+  * _Constraints_
+    * Computationally expensive
+    * Disk space
+    * Memory usage
 
-* Can you give me all the photometry for the objects in this field of view?
+9. Can I refine my search on the returned subset without having to do the whole search again?
+  * _Desired Results_
+    * Return a subset based on the previour search
+  * _Why is it desirable_
+    * It can perform search in a table much reduced in size so the operation would be much faster
+  * _Constraints_
+    * How long are we going to store these temporary tables? just for the browsing session? 1 day?
 
-* Can I refine my search on the returned subset without having to do the whole search again?
+10. Can you provide an interactive image preview?
+  * _Desired Results_
+    * A web-based platform to perform basic image processing to aid the preview process, including adjustments to the brightness, contrast, binning, producing false colour image if available.
+  * _Why is it desirable_
+    * Some features cannot be seen simultaneously because of the limited dynamic range in a typical contrast setting.
+  * _Constraints_
+    * 
 
-* Can you provide an interactive image preview?
+11. Who has also observed the same parts of the sky/objects as me? Can I have their data?
+  * _Desired Results_
+    * A huge tarball of public data. If the PIs authorise, also the private data.
+  * _Why is it desirable_
+    * Multi epoch data can be very useful to the study of variability objects
+  * _Constraints_
+    * How __truly private__ the private data are?
 
-* Can you automatically provide the nearest galaxy?
+12. Relate scheduling & archiving
+  > Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
+  * _Desired Results_
+    * When scheduling for observation, a tab will list all the related previous observations with critical information: time, magnitude/flux, spectral information etc. (related to 10.)
+  * _Why is it desirable_
+    * It can aid scheduling, especially for scheduling fixed group variability objects.
+  * _Constraints_
+    * Housing evertyhing in a giant database
 
-* Who has also observed the same parts of the sky/objects as me? Can I have their data?
+13. Can you automatically provide the nearest galaxy?
+>  related to 12.
+  * _Desired Results_
+    * 
+  * _Why is it desirable_
+    * 
+  * _Constraints_
+    * 
 
-* Relate scheduling & archiving
-  * Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
+14. Can I submit an automated search by e-mail or other mechanism?
+  * _Desired Results_
+    * Notified of the search results by e-mail when it is ready for download (if anything is found).
+  * _Why is it desirable_
+    * 
+  * _Constraints_
+    * How to prevent spam queries?
 
 ### Management/Operational
 
