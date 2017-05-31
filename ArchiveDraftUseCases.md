@@ -2,32 +2,50 @@
 
 1. Simple search & download data (i.e. science driven search constraints independent of who made the original observation)
   * _Desired Results_
+    * User provides _science driven_ search criteria such as wavelength, seeing, coordinates (galactic? equatorial?)
     * Return all the relevant data in the LT archive as per request
     * Option to search other archives available online
   * _Why is it desirable_
-    * LT and non-LT users may not be aware of past observations of the same target in the past and/or with a different telescope/instument.
+    * LT and non-LT users may not be aware of past observations of the same target in the past and/or with a different telescope/instrument. Aimed at data mining science. 
   * _Constraints_:
     * How __truly private__ are our private data?
-    * There are only a limited number of search criteria (derived or raw parameters) we can provide
+    * There are only a limited number of search criteria (derived or raw parameters) we can provide. We are limited by what is in the FITS header.
+    * A truly 'science driven' constraint would be magnitude limit at given S:N. Is that more or less use in the real world than, for example, search by integration time?
 
 2. Accessing all my own observations from the past semester
   * _Desired Results_
-    * Large data sample covering a time period
+    * User knows their own TAC proposal ID, username or some other identifier to claim all their own data.
+    * Essentially a function of daily operations as opposed to data mining.
   * _Why is it desirable_
     * The primary science goals of the LT include rapid reaction to transient events and monitor variable objects etc. Observations of this nature contain multi-epoch data of the sources and every snapshot would be useful for their scientific investigations. This "one-click search" can very much enhance the user experience.
     * For public users, they can follow one's research work easily to, for example, reproduce results.
   * _Constraints_
+    * Could potentially yield huge data quantities?
     * Would a heavy user of LT cause disk-space issue when querying all his/her data?
+    * Is there need to fine tune the search. E.g., 'all my data from this date range' rather than 'all my data'?
 
-3. Accessing my own observations daily as soon as they available
-  > Small data samples, repetitively and promptly running the same query
-  > Why daily?  Why not minute by minute?
+3a. Accessing my own observations as soon as they available (~1 day)
   * _Desired Results_
+    * User will typically be looking for a specific observation and know proposal ID, target name, observation ID etc. I.e., administrative search criteria rather than science driven.
+    * Small data samples, repetitively and promptly running the same query
+    * A human-optimised that makes it easy for the observer to quickly understand their programme's progress over a morning cup of coffee.
   * _Why is it desirable_
+    * In automated/queue operations users need to keep track of their data to update the observing strategy
+  * _Constraints_
+    *
+
+3b. Accessing my own observations as soon as they available (~1 minute)
+  * _Desired Results_
+    * User will typically be looking for a specific observation and know proposal ID, target name, observation ID etc. I.e., administrative search criteria rather than science driven.
+    * Small data samples, repetitively and promptly running the same query
+    * An condensed data exchange format that can efficiently be run rapidly, many times and is parse-able by human or software process.
+  * _Why is it desirable_
+    * For time domain science users might need to update observations intra-night, in real time.
   * _Constraints_
 
 4. Can you give me all the photometry for the objects in this field of view?
   * _Desired Results_
+    * Minimum search criteria are coordinates and cone radius. Probably also offer constraints such as filter bands, magnitude limits etc.
     * A catalogue with average and stacked magnitude in different magnitude systems (psf, kron, aperature)
   * _Why is it desirable_
     * For a single epoch data, it can be compared against other catalogues to understand the instrumental errors without accurate standards (related to 6.)
@@ -35,27 +53,37 @@
   * _Constraints_
     * Computationally expensive
     * Disk space for extra catalogues
+    * Extend definition from "photometry" to "objects with any form of derived data product". E.g., reduced spectra?
+    * Rapidly becomes complicated (technically and in presentation design) the more heterogeneous the data.
+    * Need not just the actual results but some sort of data integrity/quality assessment too
+    * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
 5. Can I have a light curve please?
   * _Desired Results_
-    * Returning light curve(s) of the queried source(s) including error bars, with the option of basic straight line, sine function, low order polynomial fits available.
+    * Returning light curve(s) of the queried source(s) including error bars
+    * option of basic straight line, sine function, low order polynomial fits available
   * _Why is it desirable_
     * LT observes a lot of varibility objects, this function can aid users in planning their observations. Especially if the plots can be provided immediately after the observation, and photometry in the entire field of view are provided, false signals due to the instrumental effects can be identified much more quickly and easily.
   * _Constraints_
     * Resources for deriving photometry for every object in the field of view
     * Disk space for extra sets of images
     * Computationally expensive (related to 4.)
+    * As written, this use case is specifically about plotting flux vs. time.
+    * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
+
 
 6. Find matching standard observations to science data
   * _Desired Results_
     * Returning standard observations. Having the option to select the matching criteria:
-      a. being taken as part of same set of observations
+      a. being taken as part of same 'set' of observations, for some definition of 'set'
       b. being taken as close in time
       c. being taken in similar conditions
+    * 'Standard' may mean arcs, flats, etc or on-sky targets such as spectrophtometric standard stars. 
   * _Why is it desirable_
     * More precise flux calibration requires more/better calibration data
   * _Constraints_
-    * A lot of environmental conditions have to be logged for (c)
+    * A lot of environmental conditions have to be logged for c
+    * Is there any way for the archive know what constitutes a useful 'standard' as opposed to any random observation?
 
 7. Can I have the associated calibration files used to reduce data?
   * _Desired Results_
@@ -64,6 +92,7 @@
     * Most of the time users reduce their data with more computationally expensive data reduction pipeline to produce higher quality science products
   * _Constraints_
     * Disk space
+    * Archive, and presumably thus FITS headers, needs to hold detailed processing history, not just result.
 
 8. Can you re-reduce this data for me using these calibration files?
   * _Desired Results_
@@ -71,17 +100,19 @@
   * _Why is it desirable_
     * Users can quickly check the results by using different combinations of calibration files
   * _Constraints_
+    * Blurs the line between repository and data handling. Creates a more integrated infrastructure.
     * Computationally expensive
     * Disk space
     * Memory usage
 
 9. Can I refine my search on the returned subset without having to do the whole search again?
   * _Desired Results_
-    * Return a subset based on the previour search
+    * Return a subset based on the previous search
   * _Why is it desirable_
     * It can perform search in a table much reduced in size so the operation would be much faster
   * _Constraints_
     * How long are we going to store these temporary tables? just for the browsing session? 1 day?
+    * Careful! The above statement about storing temporary tables assumes an implementation method. For example, 'refining' a search may purely be a client side display operation, restricting which results are rendered. It could be completely independent of the archive itself.
 
 10. Can you provide an interactive image preview?
   * _Desired Results_
