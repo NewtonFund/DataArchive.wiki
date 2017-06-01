@@ -1,12 +1,12 @@
 ### Science
 
-0.  Aim to produce access to "publication ready" data?
+**0.  Aim to produce access to "publication ready" data?**
 
   * The idea that every astronomer re-reduces all their data themself before publication is out of date, and probably does not really result in the best quality reductions?  It is not realistic to expect astronomers to be expert in all fields of multi-wavlnegth observations?  Some data sets are too large for an individual to reduce on their desktop/laptop these days?
   * Is this our problem though?
 
 
-1. Simple search & download data (i.e. science driven search constraints independent of who made the original observation)
+**1. Simple search & download data (i.e. science driven search constraints independent of who made the original observation)**
   * _Desired Results_
     * User provides _science driven_ search criteria such as wavelength, seeing, coordinates (galactic? equatorial?)
     * Return all the relevant data in the LT archive as per request
@@ -18,7 +18,7 @@
     * There are only a limited number of search criteria (derived or raw parameters) we can provide. We are limited by what is in the FITS header.
     * A truly 'science driven' constraint would be magnitude limit at given S:N. Is that more or less use in the real world than, for example, search by integration time?
 
-2. Accessing all my own observations from the past semester
+**2. Accessing all my own observations from the past semester**
   * _Desired Results_
     * User knows their own TAC proposal ID, username or some other identifier to claim all their own data.
     * Essentially a function of daily operations as opposed to data mining.
@@ -30,7 +30,7 @@
     * Would a heavy user of LT cause disk-space issue when querying all his/her data?
     * Is there need to fine tune the search. E.g., 'all my data from this date range' rather than 'all my data'?
 
-3a. Accessing my own observations as soon as they available (~1 day)
+**3a. Accessing my own observations as soon as they available (~1 day)**
   * _Desired Results_
     * User will typically be looking for a specific observation and know proposal ID, target name, observation ID etc. I.e., administrative search criteria rather than science driven.
     * Small data samples, repetitively and promptly running the same query
@@ -40,7 +40,7 @@
   * _Constraints_
     *
 
-3b. Accessing my own observations as soon as they available (~1 minute)
+**3b. Accessing my own observations as soon as they available (~1 minute)**
   * _Desired Results_
     * User will typically be looking for a specific observation and know proposal ID, target name, observation ID etc. I.e., administrative search criteria rather than science driven.
     * Small data samples, repetitively and promptly running the same query
@@ -49,7 +49,7 @@
     * For time domain science users might need to update observations intra-night, in real time.
   * _Constraints_
 
-4. Can you give me all the photometry for the objects in this field of view?
+**4. Can you give me all the photometry for the objects in this field of view?**
   * _Desired Results_
     * Minimum search criteria are coordinates and cone radius. Probably also offer constraints such as filter bands, magnitude limits etc.
     * A catalogue with average and stacked magnitude in different magnitude systems (psf, kron, aperature)
@@ -64,7 +64,7 @@
     * Need not just the actual results but some sort of data integrity/quality assessment too
     * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
-5. Can I have a light curve please?
+**5. Can I have a light curve please?**
   * _Desired Results_
     * Returning light curve(s) of the queried source(s) including error bars
     * option of basic straight line, sine function, low order polynomial fits available
@@ -79,7 +79,7 @@
     * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
 
-6. Find matching standard observations to science data
+**6. Find matching standard observations to science data**
   * _Desired Results_
     * Returning standard observations. Having the option to select the matching criteria:
       a. being taken as part of same 'set' of observations, for some definition of 'set'
@@ -92,7 +92,7 @@
     * A lot of environmental conditions have to be logged for c
     * Is there any way for the archive know what constitutes a useful 'standard' as opposed to any random observation?
 
-7. Can I have the associated calibration files used to reduce data?
+**7. Can I have the associated calibration files used to reduce data?**
   * _Desired Results_
     * Return all the related calibration files that went into the reduction
   * _Why is it desirable_
@@ -101,7 +101,7 @@
     * Disk space
     * Archive, and presumably thus FITS headers, needs to hold detailed processing history, not just result.
 
-8. Can you re-reduce this data for me using these calibration files?
+**8. Can you re-reduce this data for me using these calibration files?**
   * _Desired Results_
     * Return re-processed data
   * _Why is it desirable_
@@ -112,7 +112,7 @@
     * Disk space
     * Memory usage
 
-9. Can I refine my search on the returned subset without having to do the whole search again?
+**9. Can I refine my search on the returned subset without having to do the whole search again?**
   * _Desired Results_
     * Return a subset based on the previous search
   * _Why is it desirable_
@@ -121,7 +121,7 @@
     * How long are we going to store these temporary tables? just for the browsing session? 1 day?
     * Careful! The above statement about storing temporary tables assumes an implementation method. For example, 'refining' a search may purely be a client side display operation, restricting which results are rendered. It could be completely independent of the archive itself.
 
-10. Can you provide an interactive image preview?
+**10. Can you provide an interactive image preview?**
   * _Desired Results_
     * A web-based platform to perform basic image processing to aid the preview process, including adjustments to the brightness, contrast, binning, producing false colour image if available.
   * _Why is it desirable_
@@ -129,7 +129,7 @@
   * _Constraints_
     * 
 
-11. Who has also observed the same parts of the sky/objects as me? Can I have their data?
+**11. Who has also observed the same parts of the sky/objects as me? Can I have their data?**
   * _Desired Results_
     * A huge tarball of public data. If the PIs authorise, also the private data.
   * _Why is it desirable_
@@ -137,7 +137,7 @@
   * _Constraints_
     * How __truly private__ the private data are?
 
-12. Relate scheduling & archiving
+**12. Relate scheduling & archiving**
   > Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
   * _Desired Results_
     * When scheduling for observation, a tab will list all the related previous observations with critical information: time, magnitude/flux, spectral information etc. (related to 10.)
@@ -146,7 +146,7 @@
   * _Constraints_
     * Housing evertyhing in a giant database
 
-13. Can you automatically provide the nearest galaxy?
+**13. Can you automatically provide the nearest galaxy?**
 >  related to 12.
   * _Desired Results_
     * 
@@ -155,13 +155,14 @@
   * _Constraints_
     * 
 
-14. Can I submit an automated search by e-mail or other mechanism?
+**14. Can I submit an automated search by e-mail or other mechanism?**
   * _Desired Results_
     * Notified of the search results by e-mail when it is ready for download (if anything is found).
   * _Why is it desirable_
     * 
   * _Constraints_
     * How to prevent spam queries?
+    * Email query sounds very old fashioned!
 
 ### Management/Operational
 
