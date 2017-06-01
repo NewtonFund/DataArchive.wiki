@@ -1,7 +1,7 @@
 This is simply transcribing results from the last time we looked at archive usage from the private, internal LT wiki into this wiki so they are equally visible to ARI and NARIT.
 
 There is an ancient script in
-  telescope:/etc/cron.weekly/audit_archive_usage.csh
+  `telescope:/etc/cron.weekly/audit_archive_usage.csh`
 which once a week attempts to extract some sort of useful information from the query directories in telescope:/data/archive/scratch. It was a way of trying to preserve some of the useful information from those search logs before the weekly purge. How much use they will really be I can cannot say. You will need to read telescope:/etc/cron.weekly/audit_archive_usage.csh to figure out what data are being extracted and if they are useful.
 
 The following are the sorts of things that can be extracted:
