@@ -1,5 +1,11 @@
 ### Science
 
+0.  Aim to produce access to "publication ready" data?
+
+  * The idea that every astronomer re-reduces all their data themself before publication is out of date, and probably does not really result in the best quality reductions?  It is not realistic to expect astronomers to be expert in all fields of multi-wavlnegth observations?  Some data sets are too large for an individual to reduce on their desktop/laptop these days?
+  * Is this our problem though?
+
+
 1. Simple search & download data (i.e. science driven search constraints independent of who made the original observation)
   * _Desired Results_
     * User provides _science driven_ search criteria such as wavelength, seeing, coordinates (galactic? equatorial?)
@@ -64,6 +70,7 @@
     * option of basic straight line, sine function, low order polynomial fits available
   * _Why is it desirable_
     * LT observes a lot of varibility objects, this function can aid users in planning their observations. Especially if the plots can be provided immediately after the observation, and photometry in the entire field of view are provided, false signals due to the instrumental effects can be identified much more quickly and easily.
+    * Rapid publication is becoming more important - e.g ATEL etc - in transient astronomy, both to claim discovery and to trigger other observations. 
   * _Constraints_
     * Resources for deriving photometry for every object in the field of view
     * Disk space for extra sets of images
@@ -183,6 +190,9 @@
 * Can I make my data "truly private" so people can't find out what I have been observing?
 
 * Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 deg C
+
+  * More generally this can be interpreted as produce histograms of 1d datasets extracted from the archive?
+  * Is this data from FITS headers?  Or object catalogues?  Or derived "in real time achieve query" from the data?
 
 * What information can I have about proprietary data?
 
