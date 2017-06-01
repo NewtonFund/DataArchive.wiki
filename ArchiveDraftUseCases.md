@@ -300,3 +300,16 @@
     * 
   * _Constraints_
     * 
+
+** 16. Query database by phase
+  * _Desired Results_
+    * As well as specifying my object coordinates, I also supply a target ephemeris (T0, period)
+    * The search returns a list of the observations ordered by phase
+    * A plot of phase coverage is also very useful
+  * _Why is it desirable_
+    * I am engaged in a long/medium term monitoring programme of a periodically varying object. I aim to obtain complete phase coverage. I am looking for gaps in the existing coverage which I will then seek to fill with future observations
+    * I am only interested in data taken over a certain phase range. For example, eclipsing object. I am only interested in observations of the actual eclipse
+  * _Constraints_
+    * Timestamps will need to be converted to Heliocentric or Barycentric Julian Dates.
+
+
