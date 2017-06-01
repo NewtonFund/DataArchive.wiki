@@ -6,7 +6,7 @@ which once a week attempts to extract some sort of useful information from the q
 
 The following are the sorts of things that can be extracted:
 
-!!!Search by name:
+###Search by name:
 Gets more use than I had expect. 
 * 518 searches for 171 different target names
 * 80 were OGLE/MOA microlens events and I know Yiannis recent reprocessed a large sample of historical data.
@@ -14,7 +14,7 @@ Gets more use than I had expect.
 * ~6 are Messier objects, moon etc
 * ~15 NGC names
 
-!!!Name to RA,dec resolver:
+###Name to RA,dec resolver:
 Gets very much more use than I had expected. 
 * 73 searches for 34 different target names
 * ~3 were OGLE/MOA microlens events
