@@ -70,12 +70,12 @@
     * option of basic straight line, sine function, low order polynomial fits available
   * _Why is it desirable_
     * LT observes a lot of varibility objects, this function can aid users in planning their observations. Especially if the plots can be provided immediately after the observation, and photometry in the entire field of view are provided, false signals due to the instrumental effects can be identified much more quickly and easily.
-    * Rapid publication is becoming more important - e.g ATEL etc - in transient astronomy, both to claim discovery and to trigger other observations. 
+    * Rapid publication/dissemination is becoming more important - e.g ATEL etc - in transient astronomy, both to claim discovery and to trigger other observations. 
   * _Constraints_
     * Resources for deriving photometry for every object in the field of view
     * Disk space for extra sets of images
     * Computationally expensive (related to 4.)
-    * As written, this use case is specifically about plotting flux vs. time.
+    * As written, this use case is specifically about plotting flux vs. time.  Is it a general example of plotting two quantities against each other derived from the data archive (e.g. mag vs MJD, airmass vs seeing, redshift vs colour"?) 
     * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
 
