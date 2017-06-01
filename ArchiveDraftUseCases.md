@@ -165,138 +165,47 @@
     * How to prevent spam queries?
     * Email query sounds very old fashioned!
 
-
 ### Management/Operational
 
-1. I've forgotten my password
-  * _Desired Results_
-    * Users can reset their passwords by entering valid e-mail addresses
-  * _Why is it desirable_
-    * It is very common for users to forget their passwords
-  * _Constraints_
-    * If users forget which e-mail addresses they used it will require manual reset by LT support Astronomer
+* I've forgotten my password
 
-2. Can I get my data in a VO format?
-  * _Desired Results_
-    * LT data can be accessed with a VO interface (e.g. Aladin)
-  * _Why is it desirable_
-    * It is one of the most popular tools to unify Astronomical archive standard
-  * _Constraints_
-    * 
+* Can I get my data in a VO format?
 
-3. Can I automatically download new data when it arrives?
-> automatically?
-  * _Desired Results_
-    * Automated email sent to PIs when new data is available
-    * As an option to opt in
-  * _Why is it desirable_
-    * Efficient
-  * _Constraints_
-    * 
+* Can I automatically download new data when it arrives?
 
-4. Raw data available immediately on completion of an observation?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * Time sensitive data can be analysed immediately
-  * _Constraints_
-    * 
+* Raw data available immediately on completion of an observation?
 
-5. Will the URL of my data stay the same forever so I can download forever without doing a new query?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * Recurring (group of) users will not be producing a lot of identical temporary data
-  * _Constraints_
-    * 
+* Will the URL of my data stay the same forever so I can download for ever without doing a new query?
 
-6. Can I be notified when new data is available?
-  * _Desired Results_
-    * Users can be notified by (a) e-mail (b) a computer readable format (?) (c) a means of instant messaging
-    * As an option to opt in
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* Can I be notified when new data is available?
+  1. By email.  
+  2. By a "computer readable" format?
+  3. By TXT or twitter?
 
-7. When will this proprietary data become public?  Can you alert me when it does?
-  * _Desired Results_
-    * Automated email sent to PI when data become public
-    * As an option to opt in (1 month, 1 week, 1 day, now etc.)
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* When will this proprietary data become public?  Can you alert me when it does?
 
-8. How can I share my proprietary data with my collaborators?
-  * _Desired Results_
-    * A long life URL for large collaborations
-  * _Why is it desirable_
-    * reduce total volume of temporary file creation on site
-  * _Constraints_
-    * increased load of medium/long term file storage
+* How can I share my proprietary data with my collaborators?
 
-9. How much time has each time allocation committee used in the past 6 months?
-  > Don't forget that some instruments can generate multiple sets of data in parallel. e.g. instruments with dichroic can collect multiple sets of data at the same time.  
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * Easier to audit telescope usage
-  * _Constraints_
-    * How __truly private__ are our private data?
+* How much time has each time allocation committee used in the past 6 months?
+  * Don't forget that some instruments can generate multiple sets of data in parallel. e.g. instruments with dichroic can collect multiple sets of data at the same time.  
 
-10. Can I make my data "truly private" so people can't find out what I have been observing?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* Can I make my data "truly private" so people can't find out what I have been observing?
 
-11. Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 deg C
-  > More generally this can be interpreted as produce histograms of 1d datasets extracted from the archive?
-  > Is this data from FITS headers?  Or object catalogues?  Or derived "in real time achieve query" from the data?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 deg C
 
-12. What information can I have about proprietary data?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+  * More generally this can be interpreted as produce histograms of 1d datasets extracted from the archive?
+  * Is this data from FITS headers?  Or object catalogues?  Or derived "in real time achieve query" from the data?
 
-13. Can I create a single tarball/zip with all the results from different proposals?
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* What information can I have about proprietary data?
 
-14. How is the data structured after unpacking a tarball/zip?
-  > Can I limit the maximum number of matches/data size of tarball?
-  > Directory structure?
-  > Can I specify data format? (FITS files, text, CSV)
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* Can I create a single tarball/zip with all the results from different proposals?
 
-15. Can I receive an e-mail notification when query finishes?
-  > Users do not need to sit and wait
-  > Users can see the progress of query
-  > Users can keep a record of the link
-  * _Desired Results_
-    * 
-  * _Why is it desirable_
-    * 
-  * _Constraints_
-    * 
+* How is the data structured after unpacking a tarball/zip?
+  * Can I limit the maximum number of matches/data size of tarball?
+  * Directory structure?
+  * Can I specify data format? (FITS files, text, CSV)
+
+* Can I receive an e-mail notification when query finishes?
+  * Users do not need to sit and wait
+  * Users can see the progress of query
+  * Users can keep a record of the link
