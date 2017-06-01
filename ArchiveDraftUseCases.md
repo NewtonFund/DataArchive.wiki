@@ -1,6 +1,6 @@
 ### Science
 
-**0.  Aim to produce access to "publication ready" data?**
+**0.  Aim to provide (produce?) "publication ready" data?**
 
   * The idea that every astronomer re-reduces all their data themself before publication is out of date, and probably does not really result in the best quality reductions?  It is not realistic to expect astronomers to be expert in all fields of multi-wavlnegth observations?  Some data sets are too large for an individual to reduce on their desktop/laptop these days?
   * Is this our problem though?
