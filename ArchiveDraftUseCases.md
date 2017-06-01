@@ -301,7 +301,7 @@
   * _Constraints_
     * 
 
-** 16. Query database by phase**
+**16. Query database by phase **
   * _Desired Results_
     * As well as specifying my object coordinates, I also supply a target ephemeris (T0, period)
     * The search returns a list of the observations ordered by phase
