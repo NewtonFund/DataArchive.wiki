@@ -14,7 +14,7 @@ Gets more use than I had expect.
 * ~6 are Messier objects, moon etc
 * ~15 NGC names
 
-###Name to RA,dec resolver:
+### Name to RA,dec resolver:
 Gets very much more use than I had expected. 
 * 73 searches for 34 different target names
 * ~3 were OGLE/MOA microlens events
