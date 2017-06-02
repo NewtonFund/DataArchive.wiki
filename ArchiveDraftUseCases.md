@@ -144,7 +144,7 @@
   * _Why is it desirable_
     * It can aid scheduling, especially for scheduling fixed group variability objects.
   * _Constraints_
-    * Housing evertyhing in a giant database
+    * Housing everything in a giant database
     * Or links between different databases
 
 **13. Can you automatically provide the provide the ID and separation to the nearest galaxy and a redshift if available?**
@@ -222,12 +222,12 @@
   * _Constraints_
     * 
 
-6. Can I be notified when new data is available?
+6. How can I be notified when new data is available?
   * _Desired Results_
     * Users can be notified by (a) e-mail (b) a computer readable format (?) (c) a means of instant messaging
     * As an option to opt in
   * _Why is it desirable_
-    * 
+    * For notification of large groups. For example schools and outreach where the completion of an observation could be notified via Twitter or Facebook.
   * _Constraints_
     * 
 
@@ -296,11 +296,12 @@
   > Directory structure?
   > Can I specify data format? (FITS files, text, CSV)
   * _Desired Results_
-    * 
+    * The unpacked data is automatically placed into a destination directory structure which reflects the functional differences. For example, to separate observations from calibrations and standards.
+    * The format of the data can be specified as the FITS observation or just the numerical data.  
   * _Why is it desirable_
-    * 
+    * To avoid the user having to manually sort and organise files that are the results of a search.
   * _Constraints_
-    * 
+    * Requires a predefined output structure which may not match users preference.
 
 15. Can I receive an e-mail notification when query finishes?
   > Users do not need to sit and wait
