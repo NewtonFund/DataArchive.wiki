@@ -285,21 +285,21 @@
 
 13. Can I create a single tarball/zip with all the results from different proposals?
   * _Desired Results_
-    * 
+    * The search allows me to search for data for all proposals for which I am PI and COI.
   * _Why is it desirable_
-    * 
+    * Avoids multiple login/searches as different user. 
   * _Constraints_
     * 
 
 14. How is the data structured after unpacking a tarball/zip?
   > Can I limit the maximum number of matches/data size of tarball?
-  > Directory structure?
+  > What is the directory structure?
   > Can I specify data format? (FITS files, text, CSV)
   * _Desired Results_
     * The unpacked data is automatically placed into a destination directory structure which reflects the functional differences. For example, to separate observations from calibrations and standards.
     * The format of the data can be specified as the FITS observation or just the numerical data.  
   * _Why is it desirable_
-    * To avoid the user having to manually sort and organise files that are the results of a search.
+    * Avoids manually re-organisation of files that are the results of a search.
   * _Constraints_
     * Requires a predefined output structure which may not match users preference.
 
