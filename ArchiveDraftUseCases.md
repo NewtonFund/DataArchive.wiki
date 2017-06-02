@@ -2,7 +2,7 @@
 
 **0.  Aim to provide (produce?) "publication ready" data?**
 
-  * The idea that every astronomer re-reduces all their data themself before publication is out of date, and probably does not really result in the best quality reductions?  It is not realistic to expect astronomers to be expert in all fields of multi-wavrlength observations?  Some data sets are too large for an individual to reduce on their desktop/laptop these days?
+  * The idea that every astronomer re-reduces all their data themself before publication is out of date, and probably does not really result in the best quality reductions?  It is unrealistic to expect astronomers to be expert in all fields of multi-wavelength observations?  Some data sets are too large for an individual to reduce on their desktop/laptop these days?
   * Is this our problem though?
 
 
@@ -12,7 +12,7 @@
     * Return all the relevant data in the LT archive as per request
     * Option to search other archives available online
   * _Why is it desirable_
-    * LT and non-LT users may not be aware of past observations of the same target in the past and/or with a different telescope/instrument. Aimed at data mining science. 
+    * LT and non-LT users may not be aware of past observations of the same target in the past and/or with a different telescope/instrument. The aim is the ability to data mine the observations. 
   * _Constraints_:
     * How __truly private__ are our private data?
     * There are only a limited number of search criteria (derived or raw parameters) we can provide. We are limited by what is in the FITS header.
@@ -147,23 +147,24 @@
     * Housing evertyhing in a giant database
     * Or links between different databases
 
-**13. Can you automatically provide the nearest galaxy?**
+**13. Can you automatically provide the provide the ID and separation to the nearest galaxy and a redshift if available?**
 >  related to 12.
   * _Desired Results_
-    * 
+    * On completion of an observation or search the ID and distance of the target from the nearest galaxy within an arbitrary separation is also returned together with a redshift (if available).
   * _Why is it desirable_
-    * 
+    * Provide a warning of potential host galaxy contamination of a target object and is useful in SN classification to establish potential host galaxy and hence target redshift. 
   * _Constraints_
-    * 
+    * Requires automated query and access to online astronomy databases such as NED/SIMBAD.
 
 **14. Can I submit an automated search by e-mail or other mechanism?**
   * _Desired Results_
     * Notified of the search results by e-mail when it is ready for download (if anything is found).
   * _Why is it desirable_
-    * 
+    * To allow easy scheduled automated search of the database 
   * _Constraints_
     * How to prevent spam queries?
     * Email query sounds very old fashioned!
+    * A better method may be by direct query of the database.
 
 **15. Query database by phase**
   * _Desired Results_
