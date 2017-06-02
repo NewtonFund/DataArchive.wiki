@@ -177,6 +177,18 @@
   * _Constraints_
     * Timestamps will need to be converted to Heliocentric or Barycentric Julian Dates.
 
+**16. I want all the spectra of FGK stars that has a resolution R > 5000 in the range of 390-400 nm, S/N > 50**
+  * _Desired Results_
+    * Instead of coordinate/name search, I am only supplying intrinsic parameters of the object and the observation quality/conditions
+    * If there is no match, prompt users the highest S/N and resolution spectra available in the database
+  * _Why is it desirable_
+    * Calcium H/K lines are good indicator of stellar age, but spectral monitoring programmes are rare
+    * Stellar age of isolated stars are difficult to measure, any new data will be valuable, especially those can be associated with moving groups/clusters
+  * _Constraints_
+    * Need to have the spectra classified
+    * Need to have S/N measured
+
+
 
 ### Management/Operational
 
