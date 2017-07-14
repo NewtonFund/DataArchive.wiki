@@ -20,6 +20,9 @@ At some point over the past two years the log format changed and the audit scrip
 
 ***
 
-From here on is 2017-05-09 to 2017-07-11 only.
+From here on is 2017-05-09 to 2017-07-11 only because we have direct access to those data.
+
+2203 searches, of which 523 (49%) include a target name.
+
 
 
