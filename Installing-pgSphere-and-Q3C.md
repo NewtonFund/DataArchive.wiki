@@ -30,15 +30,15 @@ Use the pg_upgrade command. This will initially fail due to not having a compati
 
   `ALTER TABLE [table name] ADD COLUMN coords SPOINT;`
 
-8. Update coords field with pgSphere spoint type:
+8. Update coords field with pgSphere spoint type (slow)
 
   `UPDATE [table name] SET coords = SPOINT(RADIANS(ra), RADIANS(declination));`
 
-9. Add a spherical index on this field:
+9. Add a spherical index on this field (slow)
 
   `CREATE INDEX [index name] ON [table name] USING GIST(coords);`
 
-10. Sort the table on this index
+10. Sort the table on this index (slow)
 
   `CLUSTER [index name] ON [table name];`
 
@@ -54,19 +54,20 @@ pgSphere takes in arguments in *radians*
 1. To start the installation, download the [source code](https://github.com/segasai/q3c). The page also contains more use cases.
 
 `make`
+
 `make install`
 
 2. Add the extension to the database
 
-`CREATE EXTENSION q3c`
+`CREATE EXTENSION q3c;`
 
-4. Create a spatial index with Q3C
+4. Create a spatial index with Q3C (slow)
 
 `CREATE INDEX [table name]_q3c_ang2ipix_idx ON [table name] (q3c_ang2ipix(ra, declination));`
 
-5. Sort the table by the index
+5. Sort the table by the index (slow)
 
-CLUSTER [table name]_q3c_ang2ipix_idx ON [table name];
+`CLUSTER [table name]_q3c_ang2ipix_idx ON [table name];`
 
 6. Analyze your table
 
