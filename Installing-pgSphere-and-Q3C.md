@@ -7,6 +7,7 @@
 2. Install pgSphere:
 
   `make USE_PGXS=1`
+
   `sudo make install USE_PGXS=1`
 
 3. If you get an "unknown type name `int4`", then you will need to edit line.h and add the following:
