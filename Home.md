@@ -5,3 +5,5 @@
 [[Use Cases | DataArchiveUseCases]]
 
 [[Usage Audits | DataArchiveUsageAudits]]
+
+[[Spatial Index Installation | Installing-pgSphere-and-Q3C]]
