@@ -43,7 +43,7 @@ Use the pg_upgrade command. This will initially fail due to not having a compati
   `CLUSTER [index name] ON [table name];`
 
 
-## Cone search usage
+## Cone search
 
 pgSphere takes in arguments in *radians*
 
@@ -61,20 +61,20 @@ pgSphere takes in arguments in *radians*
 
 `CREATE EXTENSION q3c;`
 
-4. Create a spatial index with Q3C (slow)
+3. Create a spatial index with Q3C (slow)
 
 `CREATE INDEX [table name]_q3c_ang2ipix_idx ON [table name] (q3c_ang2ipix(ra, declination));`
 
-5. Sort the table by the index (slow)
+4. Sort the table by the index (slow)
 
 `CLUSTER [table name]_q3c_ang2ipix_idx ON [table name];`
 
-6. Analyze your table
+5. Analyze your table
 
 `ANALYZE [table name];`
 
 
-## Cone search usage
+## Cone search
 
 Q3C takes in arguments in *degrees*
 
