@@ -18,6 +18,12 @@
     * There are only a limited number of search criteria (derived or raw parameters) we can provide. We are limited by what is in the FITS header.
     * A truly 'science driven' constraint would be magnitude limit at given S:N. Is that more or less use in the real world than, for example, search by integration time?
 
+*FITS HEADER*:
+
+Intinisic: Filter, Spectra, Resolution, Seeing, Pointing, Moon Distance, Moon Illumination, Photometricity Parallactic factor, Epoch, Instrument, Telescope, Integration Time, Sky Brightness
+
+Derived: S/N, Magnitudes (PSF, aperture, kron), variable/transient/triggered, Moving Object, Source Density in FOV
+
 **2. Accessing all my own observations from the past semester**
   * _Desired Results_
     * User knows their own TAC proposal ID, username or some other identifier to claim all their own data.
@@ -29,6 +35,11 @@
     * Could potentially yield huge data quantities?
     * Would a heavy user of LT cause disk-space issue when querying all his/her data?
     * Is there need to fine tune the search. E.g., 'all my data from this date range' rather than 'all my data'?
+
+*FITS HEADER*:
+
+Different IDs, Username
+
 
 **3a. Accessing my own observations as soon as they available (~1 day)**
   * _Desired Results_
@@ -49,6 +60,11 @@
     * For time domain science users might need to update observations intra-night, in real time.
   * _Constraints_
 
+*FITS HEADER*:
+
+Different IDs
+
+
 **4. Can you give me all the photometry for the objects in this field of view?**
   * _Desired Results_
     * Minimum search criteria are coordinates and cone radius. Probably also offer constraints such as filter bands, magnitude limits etc.
@@ -64,6 +80,11 @@
     * Need not just the actual results but some sort of data integrity/quality assessment too
     * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
+*FITS HEADER*:
+
+Position, Magnitude (PSF, aperture, Kron), Epoch, Filter
+
+
 **5. Can I have a light curve please?**
   * _Desired Results_
     * Returning light curve(s) of the queried source(s) including error bars
@@ -78,6 +99,10 @@
     * As written, this use case is specifically about plotting flux vs. time.  Is it a general example of plotting two quantities against each other derived from the data archive (e.g. mag vs MJD, airmass vs seeing, redshift vs colour"?) 
     * Is this use case better served by exposing a VO interface to third part tools rather than reinventing the wheel?
 
+*FITS HEADER*:
+
+IDs, Positions, Magnitude (PSF, Aperture, Kron, Epoch), Magnitude Uncertainties, Filter, Polynomial Fit, Period, Other flags
+
 
 **6. Find matching standard observations to science data**
   * _Desired Results_
@@ -91,6 +116,11 @@
   * _Constraints_
     * A lot of environmental conditions have to be logged for c
     * Is there any way for the archive know what constitutes a useful 'standard' as opposed to any random observation?
+
+*FITS HEADER*:
+
+Different IDs, Username
+
 
 **7. Can I have the associated calibration files used to reduce data?**
   * _Desired Results_
@@ -129,6 +159,7 @@
   * _Constraints_
     * 
 
+
 **11. Who has also observed the same parts of the sky/objects as me? Can I have their data?**
   * _Desired Results_
     * A huge tarball of public data. If the PIs authorise, also the private data.
@@ -136,6 +167,7 @@
     * Multi epoch data can be very useful to the study of variability objects
   * _Constraints_
     * How __truly private__ the private data are?
+
 
 **12. Relate scheduling & archiving**
   > Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
@@ -147,6 +179,11 @@
     * Housing everything in a giant database
     * Or links between different databases
 
+*FITS HEADER*:
+
+Positions, Magnitues (PSF, Aperture, Kron), Epoch, Phase, Filter, Proper Motions, External Database IDs (e.g. SDSS)
+
+
 **13. Can you automatically provide the provide the ID and separation to the nearest galaxy and a redshift if available?**
 >  related to 12.
   * _Desired Results_
@@ -155,6 +192,12 @@
     * Provide a warning of potential host galaxy contamination of a target object and is useful in SN classification to establish potential host galaxy and hence target redshift. 
   * _Constraints_
     * Requires automated query and access to online astronomy databases such as NED/SIMBAD.
+
+
+*FITS HEADER*:
+
+External Database IDs (e.g. SDSS)
+
 
 **14. Can I submit an automated search by e-mail or other mechanism?**
   * _Desired Results_
@@ -177,6 +220,7 @@
   * _Constraints_
     * Timestamps will need to be converted to Heliocentric or Barycentric Julian Dates.
 
+
 **16. I want all the spectra of FGK stars that has a resolution R > 5000 in the range of 390-400 nm, S/N > 50**
   * _Desired Results_
     * Instead of coordinate/name search, I am only supplying intrinsic parameters of the object and the observation quality/conditions
@@ -188,6 +232,9 @@
     * Need to have the spectra classified
     * Need to have S/N measured
 
+*FITS HEADER*:
+
+Spectral Classification, Confidence Level, Resolution, Wavelength range
 
 
 ### Management/Operational
