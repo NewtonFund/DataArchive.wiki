@@ -59,11 +59,11 @@ Different IDs, Username
   * _Why is it desirable_
     * For time domain science users might need to update observations intra-night, in real time.
   * _Constraints_
+    *
 
 *FITS HEADER*:
 
 Different IDs
-
 
 **4. Can you give me all the photometry for the objects in this field of view?**
   * _Desired Results_
@@ -83,7 +83,6 @@ Different IDs
 *FITS HEADER*:
 
 Position, Magnitude (PSF, aperture, Kron), Epoch, Filter
-
 
 **5. Can I have a light curve please?**
   * _Desired Results_
@@ -131,6 +130,10 @@ Different IDs, Username
     * Disk space
     * Archive, and presumably thus FITS headers, needs to hold detailed processing history, not just result.
 
+*FITS HEADER*:
+
+Different IDs
+
 **8. Can you re-reduce this data for me using these calibration files?**
   * _Desired Results_
     * Return re-processed data
@@ -141,6 +144,10 @@ Different IDs, Username
     * Computationally expensive
     * Disk space
     * Memory usage
+
+*FITS HEADER*:
+
+Different IDs
 
 **9. Can I refine my search on the returned subset without having to do the whole search again?**
   * _Desired Results_
@@ -157,7 +164,7 @@ Different IDs, Username
   * _Why is it desirable_
     * Some features cannot be seen simultaneously because of the limited dynamic range in a typical contrast setting.
   * _Constraints_
-    * 
+    * "Re-inventing" exisiting technology (e.g. Aladin Lite)
 
 
 **11. Who has also observed the same parts of the sky/objects as me? Can I have their data?**
@@ -167,7 +174,7 @@ Different IDs, Username
     * Multi epoch data can be very useful to the study of variability objects
   * _Constraints_
     * How __truly private__ the private data are?
-
+    * Can PIs authorise other users to use their data without contacting LT staff?
 
 **12. Relate scheduling & archiving**
   > Merge Phase 2 with the science archive? For example, when you enter an object, would it be useful if the system shows when the object (or the nearest source) was observed in the past. (0-5, 0: No, it’s confusing, 5: Yes, it will help me plan the observation, Comment:)
@@ -178,13 +185,14 @@ Different IDs, Username
   * _Constraints_
     * Housing everything in a giant database
     * Or links between different databases
+    * Does the search need to be asynchronous?
 
 *FITS HEADER*:
 
 Positions, Magnitues (PSF, Aperture, Kron), Epoch, Phase, Filter, Proper Motions, External Database IDs (e.g. SDSS)
 
 
-**13. Can you automatically provide the provide the ID and separation to the nearest galaxy and a redshift if available?**
+**13. Can you automatically provide the ID and separation to the nearest galaxy and a redshift if available?**
 >  related to 12.
   * _Desired Results_
     * On completion of an observation or search the ID and distance of the target from the nearest galaxy within an arbitrary separation is also returned together with a redshift (if available).
@@ -199,7 +207,7 @@ Positions, Magnitues (PSF, Aperture, Kron), Epoch, Phase, Filter, Proper Motions
 External Database IDs (e.g. SDSS)
 
 
-**14. Can I submit an automated search by e-mail or other mechanism?**
+**14. Can I submit an automated search by e-mail or other mechanisms?**
   * _Desired Results_
     * Notified of the search results by e-mail when it is ready for download (if anything is found).
   * _Why is it desirable_
@@ -253,7 +261,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Why is it desirable_
     * It is one of the most popular tools to unify Astronomical archive standard
   * _Constraints_
-    * 
+    * VO compliant
 
 **3. Can I automatically download new data when it arrives?**
 > automatically?
@@ -263,11 +271,11 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Why is it desirable_
     * Efficient
   * _Constraints_
-    * 
+    * Can users opt-in and -out themselves without SA intervention?
 
 **4. Raw data available immediately on completion of an observation?**
   * _Desired Results_
-    * 
+    * Automated email sent to PIs when new data is available
   * _Why is it desirable_
     * Time sensitive data can be analysed immediately
   * _Constraints_
@@ -275,29 +283,32 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
 
 **5. Will the URL of my data stay the same forever so I can download forever without doing a new query?**
   * _Desired Results_
-    * 
+    * URL will stay semi-permanently (e.g. 30 days/disk is 80% full)
+    * If the temporary storage already has the desired compressed files, return the URL directly without querying the database
   * _Why is it desirable_
-    * Recurring (group of) users will not be producing a lot of identical temporary data
+    * Recurring users will not be producing a lot of identical temporary data
   * _Constraints_
-    * 
+    * Users have to keep a record of the URL (not if the second desired result is achievable)
 
 **6. How can I be notified when new data is available?**
   * _Desired Results_
-    * Users can be notified by (a) e-mail (b) a computer readable format (?) (c) a means of instant messaging
-    * As an option to opt in
+    * Users can be notified by (a) e-mail (b) a computer-readable format (?) (c) a means of instant messaging
+    * As an option to opt-in/out
   * _Why is it desirable_
-    * For notification of large groups. For example schools and outreach where the completion of an observation could be notified via Twitter or Facebook.
+    * For notification of large groups. For example schools and outreach where the completion of an observation could be notified via social media platform(s) (e.g. Twitter).
   * _Constraints_
-    * 
+    * How many ways of communication do we provide?
+    * Personal data stored.
 
-**7. When will this proprietary data become public?  Can you alert me when it does?**
+**7. When will this proprietary data become public? Can you alert me when it does? Conversely, can I keep the data private for longer than 1 year? **
   * _Desired Results_
-    * Users can be notified by (a) e-mail (b) a computer readable format (?) (c) a means of instant messaging
-    * As an option to opt in (1 month, 1 week, 1 day, now etc.)
+    * Users can be notified by (a) e-mail (b) a computer-readable format (?) (c) a means of instant messaging
+    * As an option to opt-in (1 month, 1 week, 1 day, now etc.)
   * _Why is it desirable_
-    * 
+    * It may generate more science output when more data are shared.
   * _Constraints_
-    * 
+    * Will the management become chaotic?
+    * Can people change their mind?
 
 **8. How can I share my proprietary data with my collaborators?**
   * _Desired Results_
@@ -310,45 +321,48 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
 **9. How much time has each time allocation committee used in the past 6 months?**
   > Don't forget that some instruments can generate multiple sets of data in parallel. e.g. instruments with dichroic can collect multiple sets of data at the same time.  
   * _Desired Results_
-    * 
+    * Simple way to tally the hours allocated as functions of many different variables
   * _Why is it desirable_
-    * Easier to audit telescope usage
+    * Easier to audit telescope/data usage
   * _Constraints_
     * How __truly private__ are our private data?
 
 **10. Can I make my data "truly private" so people can't find out what I have been observing?**
   * _Desired Results_
-    * 
+    * PIs name and proposals ID will not appear on the Quicklook/Recent data page (assuming a similar webpage to the current LT webpage)
   * _Why is it desirable_
-    * 
+    * For campaigns under embargo, the working groups may not wish to have any information shown publicly (e.g. gravitational wave optical counter-part searching)
   * _Constraints_
-    * 
+    * More managerial decision?
 
 **11. Can you make me a histogram of the seeing in all the data taken in May when the temperature was 10 deg C**
-  > More generally this can be interpreted as produce histograms of 1d datasets extracted from the archive?
+  > More generally this can be interpreted as producing histograms of 1d datasets extracted from the archive?
   > Is this data from FITS headers?  Or object catalogues?  Or derived "in real time achieve query" from the data?
   * _Desired Results_
-    * 
+    * Providing web tools for data visualisation
+    * Access to both science and engineering database
   * _Why is it desirable_
-    * 
+    * For engineering
   * _Constraints_
-    * 
+    * How much do we want to overlap engineering and science data?
 
-**12. What information can I have about proprietary data?**
+**12. What information can I have about other users' proprietary data?**
   * _Desired Results_
-    * 
+    * Nothing will be disclosed by default (?)
   * _Why is it desirable_
-    * 
+    * Users may not want to disclose any data information until they have the results published
   * _Constraints_
-    * 
+    * Is this an option?
+    * Does it make the data product retrieval more difficult and/or less user friendly?
 
-**13. Can I create a single tarball/zip with all the results from different proposals?**
+**13. Can I create a single tarball/zip with all/some the results from different proposals?**
   * _Desired Results_
     * The search allows me to search for data for all proposals for which I am PI and COI.
   * _Why is it desirable_
-    * Avoids multiple login/searches as different user. 
+    * Avoids multiple similar/identical searches from different users. 
   * _Constraints_
-    * 
+    * Slow down search speed(?)
+    * Storing extra information (not sensitive or personal info)
 
 **14. How is the data structured after unpacking a tarball/zip?**
   > Can I limit the maximum number of matches/data size of tarball?
@@ -358,25 +372,36 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
     * The unpacked data is automatically placed into a destination directory structure which reflects the functional differences. For example, to separate observations from calibrations and standards.
     * The format of the data can be specified as the FITS observation or just the numerical data.  
   * _Why is it desirable_
-    * Avoids manually re-organisation of files that are the results of a search.
+    * Avoids manually re-organising files that are the results of a search.
   * _Constraints_
     * Requires a predefined output structure which may not match users preference.
 
-**15. Can I receive an e-mail notification when query finishes?**
-  > Users do not need to sit and wait
-  > Users can see the progress of query
-  > Users can keep a record of the link
+**15. Can I receive an e-mail notification when a query finishes?**
   * _Desired Results_
-    * 
+    * Users can submit a query and then close the browser
+    * Users can have a record of the ULR(s) in their mail box
   * _Why is it desirable_
-    * 
+    * Users do not need to sit and wait
+    * Users can see the progress of query
+    * Users can keep a record of the link
   * _Constraints_
-    * 
+    * Need to collect personal information (e-mail)
 
 **16. Can I find the pointing/tracking accuracy as functions of time, moon distance, source density on autoguider, seeing, temperature, rotation angle ......?**
   * _Desired Results_
-    * 
+    * Simple queries interface such that users do not need to know which N tables they need to query from
   * _Why is it desirable_
-    * Diagnosis of sources of errors on the pointing/tracking
+    * Diagnosis of correlations/sources of errors on the pointing/tracking
   * _Constraints_
-    * 
+    * Are there separate science and engineering databases?
+
+**17. Require users to register to use the archive. Provide a limited service (e.g. max 10 files, tarball removed in 1 hour, 1-minute search timeout) to unregistered users?**
+  * _Desired Results_
+    * Users need to register before using the database
+    * Human verification in registration
+  * _Why is it desirable_
+    * Reduce spam
+    * More efficient use of temporary storage space
+    * Both users and administrators can keep track of the searches easily
+  * _Constraints_
+    * Personal data storage
