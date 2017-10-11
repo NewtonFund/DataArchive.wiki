@@ -405,3 +405,56 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
     * Both users and administrators can keep track of the searches easily
   * _Constraints_
     * Personal data storage
+
+**18. How scalable is the archive system?
+  * _Desired Results_
+    * Ideally the system does not suffer any performance loss
+    * Realistically the system performance drops linearly or sub-linearly
+    * An efficient architecture, rather than compensating with more hardware with higher specifications
+  * _Why is it desirable_
+    * New generation of telescopes will produce larger data files (and in some cases at higher rates)
+    * A scalable system is essential to both management and carrying out science with the archive
+    * Expect O(10^6) science and calibration (including different reduction levels) files per year from one telescope
+    * Expect O(10)TB of files per year from one telescope
+  * _Constraints_
+    * Will it lead to significant overhead during data ingestion?
+
+**19. How flexible is the archive system?
+  * _Desired Results_
+    * The system can accept any data format (with simple modifications)
+    * Efficient relational or non-relational search
+    * Easy to deploy
+  * _Why is it desirable_
+    * Require few person-hours to manage the system
+    * Adaptable to instrument/file format changes on supporting telescopes
+    * Adaptable to adding new telescope data 
+  * _Constraints_
+    * Will other telescope facilities use our design, are we considering to become a data centre?
+
+**20. Is it VO compatible?
+  * _Desired Results_
+    * Yes, both methods and formats should be VO compatible
+  * _Why is it desirable_
+    * Allows joint queries of databases distributed around the world
+  * _Constraints_
+    * Do people really use VO to check our data?
+    * Does it significantly increase the development time for little gain?
+
+**21. Can users search the database via command line/ULR directly?
+  * _Desired Results_
+    * e.g. https://github.com/astropy/astroquery/blob/master/docs/eso/eso.rst
+  * _Why is it desirable_
+    * Users can embed searches in their scripts
+  * _Constraints_
+    * Security issue?
+    * User account registration required?
+
+**22. Is the database/entire system readily mirror-able/cloud-able?
+  * _Desired Results_
+    * They are optional
+  * _Why is it desirable_
+    * More reliable system, closer to a fail-safe system
+    * Lower cost in staffing (depends on which part of the world the database is maintained) and infrastructure
+  * _Constraints_
+    * Higher cost in subscriptions
+    * Does it raise a data ownership/privacy problem?
