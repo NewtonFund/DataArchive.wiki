@@ -458,3 +458,15 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Constraints_
     * Higher cost in subscriptions
     * Does it raise a data ownership/privacy problem?
+
+**23. Virtualise the database or even the system**
+  * _Desired Results_
+    * Database runs in a container
+    * The archive system is designed alongside a VM with all dependencies
+  * _Why is it desirable_
+    * System soft+hardware changes have no impact on the running system
+    * Easy to test system changes
+  * _Constraints_
+    * Stability problem?
+    * Recovery problem?
+    * Performance hit?
