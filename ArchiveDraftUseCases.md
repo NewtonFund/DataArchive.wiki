@@ -406,7 +406,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Constraints_
     * Personal data storage
 
-**18. How scalable is the archive system?
+**18. How scalable is the archive system?**
   * _Desired Results_
     * Ideally the system does not suffer any performance loss
     * Realistically the system performance drops linearly or sub-linearly
@@ -419,7 +419,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Constraints_
     * Will it lead to significant overhead during data ingestion?
 
-**19. How flexible is the archive system?
+**19. How flexible is the archive system?**
   * _Desired Results_
     * The system can accept any data format (with simple modifications)
     * Efficient relational or non-relational search
@@ -431,7 +431,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
   * _Constraints_
     * Will other telescope facilities use our design, are we considering to become a data centre?
 
-**20. Is it VO compatible?
+**20. Is it VO compatible?**
   * _Desired Results_
     * Yes, both methods and formats should be VO compatible
   * _Why is it desirable_
@@ -440,7 +440,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
     * Do people really use VO to check our data?
     * Does it significantly increase the development time for little gain?
 
-**21. Can users search the database via command line/ULR directly?
+**21. Can users search the database via command line/ULR directly?**
   * _Desired Results_
     * e.g. https://github.com/astropy/astroquery/blob/master/docs/eso/eso.rst
   * _Why is it desirable_
@@ -449,7 +449,7 @@ Spectral Classification, Confidence Level, Resolution, Wavelength range
     * Security issue?
     * User account registration required?
 
-**22. Is the database/entire system readily mirror-able/cloud-able?
+**22. Is the database/entire system readily mirror-able/cloud-able?**
   * _Desired Results_
     * They are optional
   * _Why is it desirable_
