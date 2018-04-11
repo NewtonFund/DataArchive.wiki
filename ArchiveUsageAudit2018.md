@@ -1,8 +1,8 @@
-2018-04-11
+2018-04-11. Also a copy in our internal private wiki. Published here for the NARIT collaboration.
 
 In May 2017 we started saving all archive search logs rather than just pruning out what we thought would be useful. From that date we can therefore look back and derive statistics on all searches performed. The following are some highlights I have pulled out. If anyone has specific questions they want to ask, it may be possible. I still have the logs on disk.
 
-!!April 2018
+April 2018
 
 355 days, 6593 searches, 19.68 searches per day
 
