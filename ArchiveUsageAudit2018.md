@@ -59,7 +59,7 @@ Frequency of use of search criteria
 ||mjd || 0.12||
 ||date (non-mjd) || 10.77||
 ||''Instrumental'' || ||
-||instrument'^6^' || 47.13||
+||instrument^6 || 47.13||
 ||filter || 27.71||
 ||instmode || 1.40||
 ||binning || 0.71||
@@ -68,15 +68,15 @@ Frequency of use of search criteria
 ||Spec dispersion || 0.09||
 ||Spec. range || 0.42||
 ||''Scheduling'' || ||
-||obstype'^3^' || 6.10||
-||redlevel'^5^' || 4.29||
-||tagid'^4^' || 2.14||
+||obstype^3 || 6.10||
+||redlevel^5 || 4.29||
+||tagid^4 || 2.14||
 ||propid || 10.10||
-||userid'^2^' || 6.14||
+||userid^2 || 6.14||
 ||groupid || 0.49||
 ||obsid || 0.68||
-||public'^7^' || 31.35||
-||filename'^1^' || 2.84||
+||public^7 || 31.35||
+||filename^1 || 2.84||
 
 note1: In every single instance but one, the user was simply using filename as a surrogate for date search suggesting that the way we currently present date searches is not good. 'Proper' date searches are 10% and people trying fake date searches from the filename are nearly 3%.
 
