@@ -53,7 +53,7 @@ Frequency of use of search criteria
 ||''Observational'' || ||
 ||equ. ra,dec || 52.43||
 ||gal. l,b || 0.05||
-||Object name'^8^' || 32.12||
+||Object name^8 || 32.12||
 ||seeing || 2.44||
 ||airmass || 0.20||
 ||mjd || 0.12||
