@@ -18,33 +18,34 @@ In contrast to previous statistics, these have been filtered down to only those 
 
 2.2% of searches asked for the raw data as well as reduced.
 
-----
+
+***
+
 Frequency with which users requested certain parameters in the results table. I.e., not how often they used a criterion for selection. Just how often they asked for that parameter to appear in the results. Excluded are those parameters that are always returned by default, so you could say that the tiny numbers here just indicate our defaults are good.
 
 By far the most popular parameters are scheduling/admin;  obstype (expose,standard,flat etc), user name, reduction level (0,1,2). Among the more science-driven criteria, only seeing and binning are even marginally significant.
 
-||border=1 width=50%
-||'''Parameter''' || '''Per cent of searches'''||
-||''Observational'' || ||
-||seeing || 1.94||
-||airmass || 0.85||
-||gal l,b || 0.05||
-||mjd || 0.17||
-||''Instrumental'' || ||
-||instmode || 1.09||
-||binning || 1.62||
-||Spec resolution || 0.32||
-||Spec dispersion || 0.12||
-||Spec. range || 0.18||
-||''Scheduling'' || ||
-||obstype || 3.03||
-||redlevel || 4.25||
-||tagid || 0.61||
-||userid || 3.14||
-||groupid || 1.11||
-||obsid || 0.71||
+|'''Parameter''' | '''Per cent of searches'''|
+|''Observational'' | |
+|seeing | 1.94|
+|airmass | 0.85|
+|gal l,b | 0.05|
+|mjd | 0.17|
+|''Instrumental'' | |
+|instmode | 1.09|
+|binning | 1.62|
+|Spec resolution | 0.32|
+|Spec dispersion | 0.12|
+|Spec. range | 0.18|
+|''Scheduling'' | |
+|obstype | 3.03|
+|redlevel | 4.25|
+|tagid | 0.61|
+|userid | 3.14|
+|groupid | 1.11|
+|obsid | 0.71|
 
-----
+***
 
 Frequency of use of search criteria
 
